@@ -1,0 +1,16 @@
+EmployeeID,Date,Department,Salary,PerformanceScore,YearsEmployed,Status
+E001,2025-01-01,Engineering,75000,4.5,5,Active
+E002,2025-01-01,Engineering,80000,4.2,3,Active
+E003,2025-01-01,Marketing,65000,3.8,2,Active
+E004,2025-01-01,Marketing,70000,4.0,4,Active
+E005,2025-01-01,Sales,60000,3.5,1,Active
+E006,2025-01-01,Sales,62000,3.7,2,Active
+E007,2025-01-01,HR,55000,4.0,3,Active
+E008,2025-01-01,HR,58000,3.9,2,Active
+E009,2025-01-01,Finance,72000,4.3,5,Active
+E010,2025-01-01,Finance,74000,4.1,4,Active
+E011,2025-01-01,Engineering,78000,4.6,6,Inactive
+E012,2025-01-01,Marketing,68000,3.9,3,Active
+E013,2025-01-01,Sales,61000,3.6,1,Active
+E014,2025-01-01,HR,56000,4.1,2,Active
+E015,2025-01-01,Finance,73000,4.2,4,Active

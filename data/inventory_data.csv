@@ -1,0 +1,13 @@
+ProductID,Date,Warehouse,ProductType,StockLevel,Demand,ReorderStatus
+P001,2025-01-01,Warehouse A,Electronics,500,300,Normal
+P002,2025-01-15,Warehouse A,Electronics,450,320,Normal
+P003,2025-02-01,Warehouse A,Clothing,600,400,Normal
+P004,2025-01-01,Warehouse B,Electronics,400,250,Normal
+P005,2025-01-15,Warehouse B,Clothing,700,500,Reorder
+P006,2025-02-01,Warehouse B,Furniture,200,150,Normal
+P007,2025-01-01,Warehouse C,Electronics,350,200,Normal
+P008,2025-01-15,Warehouse C,Clothing,800,600,Reorder
+P009,2025-02-01,Warehouse C,Furniture,250,180,Normal
+P010,2025-01-01,Warehouse A,Clothing,650,450,Normal
+P011,2025-01-15,Warehouse B,Electronics,420,280,Normal
+P012,2025-02-01,Warehouse C,Clothing,750,550,Reorder

@@ -1,0 +1,13 @@
+Date,Region,Revenue,Expenses,Profit,Category
+2025-01-01,North America,100000,75000,25000,Positive
+2025-02-01,North America,120000,80000,40000,Positive
+2025-03-01,North America,110000,78000,32000,Positive
+2025-01-01,Europe,80000,60000,20000,Positive
+2025-02-01,Europe,85000,62000,23000,Positive
+2025-03-01,Europe,90000,65000,25000,Positive
+2025-01-01,Asia,95000,70000,25000,Positive
+2025-02-01,Asia,100000,72000,28000,Positive
+2025-03-01,Asia,105000,74000,31000,Positive
+2025-01-01,South America,70000,55000,15000,Neutral
+2025-02-01,South America,72000,57000,15000,Neutral
+2025-03-01,South America,75000,58000,17000,Neutral
